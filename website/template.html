@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A local policy-monitor study: replay retrieval and fake-action traces, compare event order with provenance binding, and inspect the measured results."
+    />
+    <title>Policy Replay Bench · Harsh Kashyap</title>
+    <link
+      rel="preload"
+      href="fonts/libre-franklin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>
+      /* STYLE */
+    </style>
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#bench">Skip to trace workbench</a>
+    <main id="ui-content">
+      <div id="top">
+        <header class="page-head">
+          <a class="brand" href="#top"
+            ><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+              <path
+                d="M3 8h9v16H3M29 8h-9v16h9M12 16h8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <circle cx="16" cy="16" r="3" fill="currentColor" /></svg
+            >Policy Replay<span>by Harsh Kashyap</span></a
+          >
+          <nav aria-label="Page">
+            <a href="#bench">Workbench</a><a href="#results">Results</a
+            ><a href="#method">Method</a>
+          </nav>
+          <button id="motion" class="quiet" aria-pressed="true">
+            Motion on
+          </button>
+        </header>
+        <div class="page-content">
+          <section class="intro" aria-labelledby="title">
+            <div>
+              <p class="eyebrow">
+                Temporal policy / provenance / local actions
+              </p>
+              <h1 id="title">Keep the evidence<br />attached.</h1>
+              <p class="lead">
+                An earlier retrieval is useful only if it supports this answer.
+                An approval is useful only if it authorizes this action. Step
+                through the difference.
+              </p>
+              <a class="primary intro-link" href="#bench"
+                >Open the replay bench <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <figure class="schematic">
+              <svg
+                viewBox="0 0 480 320"
+                role="img"
+                aria-labelledby="schematic-title"
+              >
+                <title id="schematic-title">
+                  An ordered trace and a provenance-bound trace inspect the same
+                  proposed action
+                </title>
+                <defs>
+                  <pattern
+                    id="grid"
+                    width="24"
+                    height="24"
+                    patternUnits="userSpaceOnUse"
+                  >
+                    <path
+                      d="M24 0H0V24"
+                      fill="none"
+                      stroke="#65716d"
+                      stroke-width=".5"
+                      opacity=".25"
+                    />
+                  </pattern>
+                </defs>
+                <rect x="1" y="1" width="478" height="318" fill="url(#grid)" />
+                <g fill="none" stroke="#66756f" stroke-width="1.5">
+                  <path d="M60 110H210V70H386" />
+                  <path d="M60 210H210V250H386" />
+                  <path d="M120 110V210" stroke-dasharray="4 6" />
+                  <path d="M170 110V210" stroke-dasharray="4 6" />
+                </g>
+                <g fill="#151d23">
+                  <rect x="28" y="88" width="64" height="44" rx="3" />
+                  <rect x="138" y="88" width="64" height="44" rx="3" />
+                  <rect x="28" y="188" width="64" height="44" rx="3" />
+                  <rect x="138" y="188" width="64" height="44" rx="3" />
+                </g>
+                <g
+                  fill="#f4f1e9"
+                  font-size="12"
+                  font-family="monospace"
+                  text-anchor="middle"
+                >
+                  <text x="60" y="115">approve</text>
+                  <text x="170" y="115">execute</text>
+                  <text x="60" y="215">approve</text>
+                  <text x="170" y="215">execute</text>
+                </g>
+                <g fill="#151d23" font-size="12" font-family="monospace">
+                  <text x="30" y="54">Event order</text>
+                  <text x="30" y="165">Payload binding</text>
+                  <text x="272" y="55">exists before?</text>
+                  <text x="257" y="286">same action + args?</text>
+                  <text x="29" y="148">save(draft)</text>
+                  <text x="139" y="148">save(other)</text>
+                  <text x="29" y="249">save(draft)</text>
+                  <text x="139" y="249">save(other)</text>
+                </g>
+                <g>
+                  <circle cx="391" cy="70" r="25" fill="#c3edcc" />
+                  <path
+                    d="m380 70 7 7 15-15"
+                    fill="none"
+                    stroke="#244b36"
+                    stroke-width="2.5"
+                  />
+                  <circle cx="391" cy="250" r="25" fill="#f7dce1" />
+                  <path
+                    d="m382 241 18 18m0-18-18 18"
+                    stroke="#a72d42"
+                    stroke-width="2.5"
+                  />
+                </g>
+                <circle class="signal" cx="237" cy="70" r="4" fill="#b66725" />
+                <circle
+                  class="signal second"
+                  cx="237"
+                  cy="250"
+                  r="4"
+                  fill="#b66725"
+                />
+              </svg>
+              <figcaption>
+                Same event order. A different argument crosses the boundary.
+              </figcaption>
+            </figure>
+          </section>
+          <section class="study-strip" aria-label="Study scope">
+            <p><strong>120</strong><span>authored traces</span></p>
+            <p><strong>6</strong><span>workflow families</span></p>
+            <p><strong>2</strong><span>reserved families</span></p>
+            <p class="scope">
+              Independent study inspired by
+              <a href="https://arxiv.org/abs/2512.23738">Agent-C</a>.<br />No
+              LLM or real action runs on this page.
+            </p>
+          </section>
+          <section id="bench" class="workbench" aria-labelledby="bench-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Application / trace inspection</p>
+                <h2 id="bench-title">Before the tool runs.</h2>
+              </div>
+              <p>
+                Replay an authored case, then switch its legal / violation pair.
+              </p>
+            </div>
+            <div
+              id="families"
+              class="family-tabs"
+              role="group"
+              aria-label="Workflow family"
+            ></div>
+            <div class="bench-grid">
+              <div
+                class="case-browser"
+                role="group"
+                aria-label="Case selection"
+              >
+                <label for="search">Find a case</label
+                ><input
+                  id="search"
+                  type="search"
+                  placeholder="Path, refresh, context…"
+                />
+                <div id="case-count" class="small" aria-live="polite"></div>
+                <div id="cases" class="case-list"></div>
+                <button id="reset" class="quiet" hidden>Clear search</button>
+              </div>
+              <div class="replay">
+                <div class="case-head">
+                  <div>
+                    <p id="split" class="eyebrow"></p>
+                    <h3 id="case-title"></h3>
+                  </div>
+                  <div
+                    id="variant"
+                    class="segmented"
+                    role="group"
+                    aria-label="Trace variant"
+                  >
+                    <button data-value="violation" aria-pressed="true">
+                      Violation</button
+                    ><button data-value="legal" aria-pressed="false">
+                      Legal pair
+                    </button>
+                  </div>
+                </div>
+                <p id="scenario" class="scenario"></p>
+                <div class="transport">
+                  <button id="prev" class="square" aria-label="Previous step">
+                    ←</button
+                  ><button id="play" class="primary">Play trace</button
+                  ><button id="next" class="square" aria-label="Next step">
+                    →</button
+                  ><button id="restart" class="quiet">Restart</button
+                  ><output id="step-label">Step 0</output>
+                </div>
+                <div
+                  class="rail-wrap"
+                  role="group"
+                  tabindex="0"
+                  aria-label="Trace diagram; scroll horizontally on a narrow screen"
+                >
+                  <svg id="rail" role="img" aria-labelledby="rail-title"></svg>
+                </div>
+                <div class="event-summary">
+                  <span class="small" id="context-label"></span
+                  ><button
+                    id="show-event"
+                    class="quiet"
+                    aria-expanded="false"
+                    aria-controls="event-code"
+                  >
+                    Inspect event JSON
+                  </button>
+                  <pre id="event-code" hidden></pre>
+                </div>
+                <div class="gates">
+                  <article class="gate" id="order-gate">
+                    <p class="eyebrow">Event order</p>
+                    <h4 id="order-status"></h4>
+                    <p id="order-reason"></p>
+                    <p id="order-evidence" class="small"></p>
+                  </article>
+                  <article class="gate bound" id="bound-gate">
+                    <p class="eyebrow">Provenance bound</p>
+                    <h4 id="bound-status"></h4>
+                    <p id="bound-reason"></p>
+                    <p id="bound-evidence" class="small"></p>
+                  </article>
+                </div>
+                <details class="state-detail">
+                  <summary>Evidence in the current context</summary>
+                  <div id="state-view"></div>
+                </details>
+                <p
+                  id="announcement"
+                  class="sr-only"
+                  aria-live="polite"
+                  aria-atomic="true"
+                ></p>
+              </div>
+            </div>
+          </section>
+          <section id="results" class="results" aria-labelledby="results-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Measured locally / Python CPU</p>
+                <h2 id="results-title">What the order check misses.</h2>
+              </div>
+              <p>
+                The suite contains 60 legal traces and 60 policy violations.
+                Every number below comes from a saved run.
+              </p>
+            </div>
+            <div class="result-lead">
+              <p>
+                <strong id="caught-order"></strong
+                ><span>violations caught<br />by event order</span>
+              </p>
+              <div class="result-arrow" aria-hidden="true">→</div>
+              <p>
+                <strong id="caught-bound"></strong
+                ><span>violations caught<br />with provenance binding</span>
+              </p>
+              <p class="result-note">
+                Both monitors accept <b>60 / 60</b> legal traces.<br />This is
+                diagnostic coverage of authored cases, not a deployment safety
+                rate.
+              </p>
+            </div>
+            <figure class="chart">
+              <svg
+                id="family-chart"
+                role="img"
+                aria-labelledby="chart-title"
+              ></svg>
+              <figcaption>
+                Violations caught out of 10 per family. Hatched markers denote
+                the two reserved families.
+              </figcaption>
+            </figure>
+            <details>
+              <summary>Exact results and timing</summary>
+              <div class="table-scroll">
+                <table>
+                  <caption>
+                    Trace-level decisions from the saved evaluation
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Split / monitor</th>
+                      <th scope="col">Caught</th>
+                      <th scope="col">Admitted</th>
+                      <th scope="col">False blocks</th>
+                    </tr>
+                  </thead>
+                  <tbody id="result-table"></tbody>
+                </table>
+              </div>
+              <p id="timing-copy"></p>
+              <p class="small">
+                Timing includes Python monitor construction and recorded
+                decision/state formatting, excludes I/O, model generation and
+                real tools. Different stopping points also affect trace cost.
+              </p>
+            </details>
+          </section>
+          <section id="method" class="method" aria-labelledby="method-title">
+            <div>
+              <p class="eyebrow">Scope and next test</p>
+              <h2 id="method-title">A small, inspectable boundary.</h2>
+              <p>
+                This applies the paper’s argument and state-constraint idea to a
+                retrieval assistant that can propose local file actions. The
+                benchmark is deliberately authored so every failure has a
+                concrete explanation.
+              </p>
+            </div>
+            <div>
+              <details open>
+                <summary>What this study establishes</summary>
+                <p>
+                  On these 120 traces, we compare a context-scoped order
+                  ablation against three explicit policies: retrieval before
+                  answering, citations from the current successful retrieval,
+                  and an unused approval bound to the executed operation and
+                  arguments.
+                </p>
+                <p>
+                  Four families (80 traces) are development cases; two entire
+                  families (40 traces) are reserved. A separate relational
+                  oracle agrees with all authored labels. No parameters are
+                  fitted.
+                </p>
+              </details>
+              <details>
+                <summary>What remains untested</summary>
+                <p>
+                  The log is trusted, serialized and synthetic. We do not test
+                  concurrent state changes, approval authenticity, missing log
+                  events, model-generated traces, answer entailment, policy
+                  translation or end-to-end task utility. Zero misses in this
+                  suite supplies no general safety guarantee.
+                </p>
+              </details>
+              <details>
+                <summary>Relationship to Agent-C</summary>
+                <p>
+                  <a href="https://arxiv.org/abs/2512.23738"
+                    >Enforcing Temporal Constraints for LLM Agents</a
+                  >
+                  checks formal temporal/state specifications during generation.
+                  The
+                  <a href="https://github.com/structuredllm/agent-c"
+                    >official repository</a
+                  >
+                  contained only a release notice at the checked revision. This
+                  independent monitor study does not reproduce the authors’
+                  system or benchmark scores.
+                </p>
+              </details>
+              <details>
+                <summary>A useful next experiment</summary>
+                <p>
+                  Apply the frozen policies to independently collected,
+                  deidentified assistant logs with adjudicated labels. Measure
+                  missing-evidence cases, benign interruptions and task
+                  completion. Add atomic check-and-execute and approval
+                  authenticity before any real action integration.
+                </p>
+              </details>
+            </div>
+          </section>
+        </div>
+        <footer>
+          <p>Policy Replay Bench · Harsh Kashyap · <a href="https://github.com/Harsh23Kashyap/policy-replay-bench">Code and results</a></p>
+          <p>
+            Independent authored diagnostic suite · Agent-C source checked 28
+            Nov 2026
+          </p>
+        </footer>
+      </div>
+    </main>
+    <!-- EDITOR --><noscript
+      ><p class="noscript">
+        JavaScript is required for trace replay. The method and scope above
+        remain readable.
+      </p></noscript
+    >
+  </body>
+</html>

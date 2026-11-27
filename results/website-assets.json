@@ -2,8 +2,8 @@
   "files": [
     {
       "file": "index.html",
-      "bytes": 91662,
-      "gzip_bytes": 16907
+      "bytes": 91769,
+      "gzip_bytes": 16947
     },
     {
       "file": ".nojekyll",
@@ -41,7 +41,7 @@
       "gzip_bytes": 1962
     }
   ],
-  "total_bytes": 423256,
-  "gzip_bytes": 77997,
+  "total_bytes": 423363,
+  "gzip_bytes": 78037,
   "external_runtime_dependencies": 0
 }

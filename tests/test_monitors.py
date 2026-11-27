@@ -68,6 +68,17 @@ class PolicyTests(unittest.TestCase):
         self.assertFalse(same_json(1, 1.0))
         self.assertFalse(same_json([1, 2], [2, 1]))
 
+    def test_signed_float_zero_matches_independent_oracle(self):
+        for approved, executed, valid in [(-0.0, 0.0, True), (0.0, -0.0, True), (0, 0.0, False)]:
+            events = [
+                {"kind": "approve", "session": "s", "actor": "owner", "turn": 1,
+                 "ok": True, "token": "t", "operation": "save", "args": {"nested": [approved]}},
+                {"kind": "execute", "session": "s", "actor": "owner", "turn": 1,
+                 "token": "t", "operation": "save", "args": {"nested": [executed]}},
+            ]
+            self.assertEqual(first_violation(events), None if valid else 1)
+            self.assertEqual(replay(events, ProvenanceBound)["accepted"], valid)
+
     def test_baseline_binds_context_but_omits_payload(self):
         by_id = {t["id"]: t for t in self.traces}
         self.assertFalse(replay(by_id["context-01-violation"]["events"], EventOrder)["accepted"])

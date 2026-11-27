@@ -7,8 +7,18 @@ def context(event):
     return event["session"], event["actor"], event["turn"]
 
 
+def canonical(value):
+    if isinstance(value, dict):
+        return {key: canonical(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [canonical(item) for item in value]
+    if type(value) is float and value == 0:
+        return 0.0
+    return value
+
+
 def payload(event):
-    return event["operation"], json.dumps(event["args"], sort_keys=True,
+    return event["operation"], json.dumps(canonical(event["args"]), sort_keys=True,
                                          separators=(",", ":"), allow_nan=False)
 
 

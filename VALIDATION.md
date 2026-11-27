@@ -4,13 +4,13 @@
 
 Protocol and 120 authored trace fixtures were frozen before monitor evaluation. All variants remain in one family split. The independent relational oracle agrees with all 120 first-violation labels. The complete main-paper and appendix reading is documented in SOURCE_COVERAGE.md; the official repository has only its release notice at the checked revision.
 
-The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 benign false blocks for either monitor. No policy or fixture correction was needed after that run. The oracle agreement metadata was changed from a literal suite-size constant to a counter incremented only after successful comparisons. Both splits were rerun; decisions/counts remained identical. `results/first-run-summary.json` preserves the original summary. The current timing run is authoritative for the website; exact samples and machine metadata are saved.
+The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 benign false blocks for either monitor. No authored label or fixture correction was needed after that run. The oracle agreement metadata was changed from a literal suite-size constant to a counter incremented only after successful comparisons. Both splits were rerun; decisions/counts remained identical. `results/first-run-summary.json` preserves the original summary. The current timing run is authoritative for the website; exact samples and machine metadata are saved.
 
 `python3 validate.py` independently checks all 240 saved monitor replays against the current code, all 120 oracle/label comparisons, source-code/input hashes and summary arithmetic. No full Agent-C reproduction or published benchmark claim is made.
 
 ## Checks completed
 
-- Fourteen unit/artifact tests pass, covering the frozen suite, grouped split, independent oracle, first faults/early stop, context scoping, JSON types, metadata separation, fresh state, unknown tools, actual saved output consistency, editor infrastructure and public build allowlist.
+- Fifteen unit/artifact tests pass, covering the frozen suite, grouped split, independent oracle, first faults/early stop, context scoping, JSON types, metadata separation, fresh state, unknown tools, actual saved output consistency, editor infrastructure and public build allowlist.
 - `node --check website/app.js` passes.
 - `python3 build_website.py` builds data from saved outputs and emits only index, application/data scripts, licensed fonts and .nojekyll in `website/dist`.
 - A public-bundle test rejects private filesystem paths, portfolio tracker, resume, Gmail and development axe markers.
@@ -25,6 +25,8 @@ The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 be
 4. Fixed mobile grid min-content overflow, landmark/name semantics and accessible family-name spacing.
 5. Added the UI skill's full editing/text tools, listener restoration after edit/cancel, large-type layout and a native-dialog size override.
 6. Fixed the development audit builder to append its script only at the final body tag, avoiding a second injection into the editor's downloadable HTML string.
+
+7. Independent review found a signed floating-zero mismatch outside the authored suite. Amendment 01 records the correction, new numeric regression and unchanged full-suite rerun; the pre-review summary is preserved.
 
 ## Delivery status
 

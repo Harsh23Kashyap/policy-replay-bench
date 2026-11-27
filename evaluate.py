@@ -67,10 +67,10 @@ def main():
                 if repetition >= 0:
                     timing.append({"repetition": repetition, "monitor": name, "trace_id": trace["id"],
                                    "nanoseconds": elapsed, "reached_events": result["reached_events"]})
-    summary = {"protocol_version": 1, "created_at": datetime.now(timezone.utc).isoformat(),
+    summary = {"protocol_version": "1+amendment-01", "created_at": datetime.now(timezone.utc).isoformat(),
                "suite": {"traces": 120, "pairs": 60, "families": 6, "development": 80, "heldout": 40},
                "oracle_agreement": oracle_agreement, "environment": {"python": sys.version, "platform": platform.platform(), "machine": platform.machine()},
-               "hashes": {str(p.relative_to(ROOT)): sha(p) for p in [ROOT / n for n in ["PROTOCOL.md", "traces.json", "monitor.py", "oracle.py", "evaluate.py", "scripts/author_traces.py"]]},
+               "hashes": {str(p.relative_to(ROOT)): sha(p) for p in [ROOT / n for n in ["PROTOCOL.md", "PROTOCOL_AMENDMENT_01.md", "traces.json", "monitor.py", "oracle.py", "evaluate.py", "scripts/author_traces.py"]]},
                "monitors": {}}
     for name in MONITORS:
         selected = [r for r in rows if r["monitor"] == name]

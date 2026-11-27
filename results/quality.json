@@ -1,0 +1,16 @@
+{
+  "implementation_commit": "b314f82b789f2b99cb657224c888944449b8dc33",
+  "ci_run_url": "https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46070798514",
+  "ci_conclusion": "success",
+  "hosted_url": "https://harsh23kashyap.github.io/policy-replay-bench/",
+  "source_method": "Official PageSpeed Insights UI observed through CUA Chrome; no locally controlled headless browser",
+  "lighthouse_version": "13.6.0",
+  "reported_at": "2026-11-28T03:02:00+05:30",
+  "mobile": {"performance":98,"accessibility":100,"best_practices":100,"seo":100,"fcp_seconds":0.9,"lcp_seconds":0.9,"tbt_ms":0,"cls":0,"speed_index_seconds":3.8},
+  "desktop": {"performance":100,"accessibility":100,"best_practices":100,"seo":100,"fcp_seconds":0.3,"lcp_seconds":0.3,"tbt_ms":0,"cls":0.004,"speed_index_seconds":0.4},
+  "report_url": "https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-policy-replay-bench/4xj5spboxk2jb72pwvjsbg",
+  "field_data_available": false,
+  "manual_gaps": ["Complete live VoiceOver session not performed", "Local axe manual contrast nodes require scoped manual review", "No claim across every browser or assistive technology"],
+  "cache_insight": {"estimated_savings_kib":56,"observed_ttl_minutes":10,"unscored":true,"host":"GitHub Pages"},
+  "outreach_sent": false
+}

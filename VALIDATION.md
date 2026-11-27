@@ -15,7 +15,7 @@ The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 be
 - `python3 build_website.py` builds data from saved outputs and emits only index, application/data scripts, licensed fonts and .nojekyll in `website/dist`.
 - A public-bundle test rejects private filesystem paths, portfolio tracker, resume, Gmail and development axe markers.
 - Browser QA, accessibility-tree review, keyboard checks, exact responsive document widths and editor/text tools are recorded in `website/UI-REVIEW.md`.
-- Final normal-page axe run with editor tools: no violations, 42 passing checks, 44 contrast nodes requiring manual review. Primary text/mark colors were checked numerically. Actual VoiceOver and Lighthouse were not run.
+- Final normal-page axe run with editor tools: no violations, 42 passing checks, 44 contrast nodes requiring manual review. Primary text/mark colors were checked numerically. A complete live VoiceOver session was not run. Official PageSpeed Insights laboratory results are recorded in DELIVERY.md.
 
 ## Corrections made
 
@@ -30,4 +30,4 @@ The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 be
 
 ## Delivery status
 
-Research, recorded results, tests, static build and local browser review are complete for this bounded study. Repository publication and hosted verification are pending the parent agent's privacy review. No outreach was sent. No root professor tracker or other professor's research directory was edited.
+Research, recorded results, tests, static build, local review, public repository publication, successful Pages deployment, hosted behavior checks and official PageSpeed Insights laboratory tests are complete for this bounded study. See DELIVERY.md for exact commit/run/report links and remaining manual gaps. No outreach was sent. No root professor tracker or other professor's research directory was edited.

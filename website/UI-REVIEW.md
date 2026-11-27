@@ -27,8 +27,8 @@ This pass used the browser accessibility tree and keyboard controls. A full live
 
 The only persistent scene animation is a small evidence-route signal. Replay begins on user request, supports pause, and respects the motion toggle and reduced-motion media query. Reduced motion has a CSS fallback and disables auto-play in code; an OS-level reduced-motion toggle was not exercised during this browser pass.
 
-The static production allowlist is approximately 423 KB uncompressed and 78 KB when each asset is gzip-compressed for a size estimate. It has no external runtime dependencies, no analytics and self-hosted fonts. This is an asset audit; no Lighthouse score, field Core Web Vitals or throttled-network claim is made.
+The static production allowlist is approximately 423 KB uncompressed and 78 KB when each asset is gzip-compressed for a size estimate. It has no external runtime dependencies, no analytics and self-hosted fonts. The asset audit is separate from the later official PageSpeed Insights laboratory run: mobile 98/100/100/100 and desktop 100/100/100/100 for performance/accessibility/best-practices/SEO. Those reports, throttling conditions and metrics are linked in DELIVERY.md. No real-user field Core Web Vitals claim is made.
 
 ## Remaining delivery checks
 
-The website was built and inspected locally. GitHub publication, Pages deployment and hosted browser checks must be recorded separately. The public build excludes the local paper/text reading copies, all QA harnesses and private portfolio records.
+The website was built and inspected locally, then published to GitHub Pages and checked through the hosted UI. Exact deployment and official PageSpeed evidence are recorded in DELIVERY.md. The public build excludes the local paper/text reading copies, all QA harnesses and private portfolio records.

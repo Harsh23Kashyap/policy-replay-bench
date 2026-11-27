@@ -2,7 +2,7 @@
 
 The independent study and static application are published at [Policy Replay Bench](https://harsh23kashyap.github.io/policy-replay-bench/) with [source and recorded results on GitHub](https://github.com/Harsh23Kashyap/policy-replay-bench).
 
-The browser and performance checks below apply to implementation commit `b314f82b789f2b99cb657224c888944449b8dc33`. Its [GitHub Actions run 46070798514](https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46070798514) completed successfully, including 15 tests, validation of all 240 saved monitor replays, JavaScript syntax, static build and Pages deployment. Later documentation-only commits do not change the application evaluated by that report.
+The browser and performance checks below apply to implementation commit `b314f82b789f2b99cb657224c888944449b8dc33`. Its [GitHub Actions run 46070798514](https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46070798514) completed successfully, including 15 tests, validation of all 240 saved monitor replays, JavaScript syntax, static build and Pages deployment. The original performance report is retained for that measured implementation. Later shared-utility fixes are recorded below; their performance was not remeasured, and the research outputs and timings are unchanged.
 
 ## Published commits
 
@@ -13,8 +13,14 @@ The browser and performance checks below apply to implementation commit `b314f82
 | `0ba072f` | Interactive application, evidence views, charts and editing/text tools |
 | `80ebdf6` | Static Pages workflow and public project documentation |
 | `b314f82` | Reviewed signed-floating-zero correction, explicit amendment and full-suite rerun |
+| `33f10d7` | Wrapped source header at390px/200% |
+| `88129b3` | Scoped44px utility controls and nonshrinking14px icons |
+| `76b747c` | Bound editor/download CSS to the explicit owned stylesheet |
+| `330ef1d` | Explicit utility accessible labels |
 
 The public source uses the owner's GitHub no-reply identity. Authored code is MIT licensed; fonts retain their OFL licenses. Local paper/text copies, the upstream release-notice copy, screenshots and development harnesses are excluded. No portfolio tracker, application email or resume is published.
+
+The shared-utility implementation at `330ef1d55f6b45bd2269ad2d56417014499e4505` passed [CI/Pages run46076590785](https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46076590785). CUA confirmed narrow/enlarged header bounds, nonzero icons, Styles ownership and Apply/Save restoring trace controls. These later checks do not replace the historical PSI measurement.
 
 ## Hosted application checks
 

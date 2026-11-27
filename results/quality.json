@@ -6,11 +6,55 @@
   "source_method": "Official PageSpeed Insights UI observed through CUA Chrome; no locally controlled headless browser",
   "lighthouse_version": "13.6.0",
   "reported_at": "2026-11-28T03:02:00+05:30",
-  "mobile": {"performance":98,"accessibility":100,"best_practices":100,"seo":100,"fcp_seconds":0.9,"lcp_seconds":0.9,"tbt_ms":0,"cls":0,"speed_index_seconds":3.8},
-  "desktop": {"performance":100,"accessibility":100,"best_practices":100,"seo":100,"fcp_seconds":0.3,"lcp_seconds":0.3,"tbt_ms":0,"cls":0.004,"speed_index_seconds":0.4},
+  "mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "fcp_seconds": 0.9,
+    "lcp_seconds": 0.9,
+    "tbt_ms": 0,
+    "cls": 0,
+    "speed_index_seconds": 3.8
+  },
+  "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "fcp_seconds": 0.3,
+    "lcp_seconds": 0.3,
+    "tbt_ms": 0,
+    "cls": 0.004,
+    "speed_index_seconds": 0.4
+  },
   "report_url": "https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-policy-replay-bench/4xj5spboxk2jb72pwvjsbg",
   "field_data_available": false,
-  "manual_gaps": ["Complete live VoiceOver session not performed", "Local axe manual contrast nodes require scoped manual review", "No claim across every browser or assistive technology"],
-  "cache_insight": {"estimated_savings_kib":56,"observed_ttl_minutes":10,"unscored":true,"host":"GitHub Pages"},
-  "outreach_sent": false
+  "manual_gaps": [
+    "Complete live VoiceOver session not performed",
+    "Local axe manual contrast nodes require scoped manual review",
+    "No claim across every browser or assistive technology"
+  ],
+  "cache_insight": {
+    "estimated_savings_kib": 56,
+    "observed_ttl_minutes": 10,
+    "unscored": true,
+    "host": "GitHub Pages"
+  },
+  "outreach_sent": false,
+  "utility_followup": {
+    "implementation_commit": "330ef1d55f6b45bd2269ad2d56417014499e4505",
+    "ci_run_url": "https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46076590785",
+    "ci_conclusion": "success",
+    "date": "2026-11-28",
+    "checks": [
+      "390px and200% source header",
+      "44px targets and14px SVGs",
+      "owned stylesheet isolation",
+      "Apply/Save/Next restoration",
+      "explicit accessible labels"
+    ],
+    "performance_remeasured": false,
+    "scientific_artifacts_changed": false
+  }
 }

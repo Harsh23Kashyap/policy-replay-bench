@@ -15,7 +15,7 @@
       type="font/woff2"
       crossorigin
     />
-    <style>
+    <style id="ui-page-styles">
       @font-face {
   font-family: Franklin;
   src: url(fonts/libre-franklin.woff2) format("woff2");
@@ -3173,7 +3173,7 @@ footer {
     isEditing = true;
     const content = document.getElementById("ui-content");
     editSnapshot = content.innerHTML;
-    editStylesSnapshot = document.querySelector("head style").textContent;
+    editStylesSnapshot = document.getElementById("ui-page-styles").textContent;
     editControls = [...content.querySelectorAll("input, select, textarea")].map(
       (control) => ({
         id: control.id,
@@ -3216,7 +3216,7 @@ footer {
   function cancelEdits() {
     const content = document.getElementById("ui-content");
     content.innerHTML = editSnapshot;
-    document.querySelector("head style").textContent = editStylesSnapshot;
+    document.getElementById("ui-page-styles").textContent = editStylesSnapshot;
     restoreEditControls();
     content.contentEditable = "false";
     content.style.outline = "";
@@ -3231,11 +3231,11 @@ footer {
 
   function downloadEdits() {
     const content = document.getElementById("ui-content");
-    const styleEl = document.querySelector("head style");
+    const styleEl = document.getElementById("ui-page-styles");
     const html =
       '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' +
       document.title +
-      "</title>\n<style>\n" +
+      "</title>\n<style id=\"ui-page-styles\">\n" +
       (styleEl ? styleEl.textContent : "") +
       "\n</style>\n</head>\n<body>\n" +
       content.innerHTML +
@@ -3383,7 +3383,7 @@ footer {
 
   function openSourceEditor() {
     const content = document.getElementById("ui-content");
-    const styleEl = document.querySelector("head style");
+    const styleEl = document.getElementById("ui-page-styles");
     editorContentCache = content.innerHTML;
     editorStylesCache = styleEl ? styleEl.textContent : "";
     editorTab = "content";
@@ -3431,7 +3431,7 @@ footer {
     if (editorTab === "content") editorContentCache = area.value;
     else editorStylesCache = area.value;
     document.getElementById("ui-content").innerHTML = editorContentCache;
-    const styleEl = document.querySelector("head style");
+    const styleEl = document.getElementById("ui-page-styles");
     if (styleEl) styleEl.textContent = editorStylesCache;
     restoreEditControls(isEditing);
     closeSourceEditor();

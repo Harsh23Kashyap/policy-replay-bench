@@ -1035,3 +1035,7 @@ footer {
   }
 }
 #ui-editor-modal{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0}#ui-toolbar button svg{stroke:#151d23!important}#ui-toolbar #size-label{opacity:1!important}#ui-editor-modal>div>div:first-child{flex-wrap:wrap;gap:8px}#ui-edit-bar svg{min-width:14px}
+
+/* Keep source controls reachable when enlarged text wraps on narrow screens. */
+#ui-editor-modal > div > div:first-child { flex-shrink: 0; }
+#ui-editor-modal > div > div:first-child > div { flex-wrap: wrap; min-width: 0; }

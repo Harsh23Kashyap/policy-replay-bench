@@ -31,3 +31,5 @@ The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 be
 ## Delivery status
 
 Research, recorded results, tests, static build, local review, public repository publication, successful Pages deployment, hosted behavior checks and official PageSpeed Insights laboratory tests are complete for this bounded study. See DELIVERY.md for exact commit/run/report links and remaining manual gaps. No outreach was sent. No root professor tracker or other professor's research directory was edited.
+
+Mobile editor follow-up, 28 November 2026: at a real 390px embedded document viewport and the page toolbar's 200% text setting, source-header groups wrap without shrinking. Observed button bounds were Content 32–158.2px, Styles 160.2–264.8px, Apply 32–132.2px and Back 140.2–230.4px. Back closed the dialog. Private screenshot: `analysis/gagandeep-qa-2026-11-28/source-header-390-200.jpg` in the portfolio workspace. This additive layout fix changes no research artifact or saved timing.

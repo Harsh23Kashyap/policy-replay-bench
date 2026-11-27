@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-28",
+  "paper": {
+    "title": "Enforcing Temporal Constraints for LLM Agents",
+    "url": "https://arxiv.org/abs/2512.23738",
+    "version": "v1",
+    "pages_read": 49,
+    "text_lines_read": 2615,
+    "pdf_sha256": "daa0511ea7da45b6934446c81d656e4ed9ccc35ef00488a889840518f731f88f"
+  },
+  "official_repository": {
+    "url": "https://github.com/structuredllm/agent-c",
+    "revision": "70b536ad9a867d445aa2944033ab06efe220d412",
+    "tree_files": ["README.md"],
+    "readme_sha256": "ae31d1c25df29f45ed933fcdc910e7e7d4e217293b05e72c306b9962821adaa7",
+    "implementation_available": false,
+    "experiment_artifacts_available": false
+  },
+  "study_relation": "Independent paper-inspired diagnostic ablation and application; no original Agent-C reproduction claim.",
+  "suite_origin": "Authored local fake workflow events; not the Agent-C or tau-bench dataset."
+}

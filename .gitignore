@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+sources/*.pdf
+sources/*.txt
+website/qa/
+qa-screenshots/
+website/dist/
+sources/agent-c-README.md

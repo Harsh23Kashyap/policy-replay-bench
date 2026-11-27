@@ -13,14 +13,14 @@ The browser and performance checks below apply to implementation commit `b314f82
 | `0ba072f` | Interactive application, evidence views, charts and editing/text tools |
 | `80ebdf6` | Static Pages workflow and public project documentation |
 | `b314f82` | Reviewed signed-floating-zero correction, explicit amendment and full-suite rerun |
-| `33f10d7` | Wrapped source header at390px/200% |
-| `88129b3` | Scoped44px utility controls and nonshrinking14px icons |
+| `33f10d7` | Wrapped source header at 390 px / 200% |
+| `88129b3` | Scoped 44 px utility controls and nonshrinking 14 px icons |
 | `76b747c` | Bound editor/download CSS to the explicit owned stylesheet |
 | `330ef1d` | Explicit utility accessible labels |
 
 The public source uses the owner's GitHub no-reply identity. Authored code is MIT licensed; fonts retain their OFL licenses. Local paper/text copies, the upstream release-notice copy, screenshots and development harnesses are excluded. No portfolio tracker, application email or resume is published.
 
-The shared-utility implementation at `330ef1d55f6b45bd2269ad2d56417014499e4505` passed [CI/Pages run46076590785](https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46076590785). CUA confirmed narrow/enlarged header bounds, nonzero icons, Styles ownership and Apply/Save restoring trace controls. These later checks do not replace the historical PSI measurement.
+The shared-utility implementation at `330ef1d55f6b45bd2269ad2d56417014499e4505` passed [CI/Pages run 46076590785](https://github.com/Harsh23Kashyap/policy-replay-bench/actions/runs/46076590785). CUA confirmed narrow/enlarged header bounds, nonzero icons, Styles ownership and Apply/Save restoring trace controls. These later checks do not replace the historical PSI measurement.
 
 ## Hosted application checks
 

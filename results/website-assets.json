@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 91662,
+      "gzip_bytes": 16907
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "gzip_bytes": 20
+    },
+    {
+      "file": "data.js",
+      "bytes": 265601,
+      "gzip_bytes": 8919
+    },
+    {
+      "file": "app.js",
+      "bytes": 13377,
+      "gzip_bytes": 4341
+    },
+    {
+      "file": "fonts/libre-franklin.woff2",
+      "bytes": 29336,
+      "gzip_bytes": 29364
+    },
+    {
+      "file": "fonts/ibm-plex-mono-OFL.txt",
+      "bytes": 4362,
+      "gzip_bytes": 1945
+    },
+    {
+      "file": "fonts/mono.woff2",
+      "bytes": 14516,
+      "gzip_bytes": 14539
+    },
+    {
+      "file": "fonts/libre-franklin-OFL.txt",
+      "bytes": 4402,
+      "gzip_bytes": 1962
+    }
+  ],
+  "total_bytes": 423256,
+  "gzip_bytes": 77997,
+  "external_runtime_dependencies": 0
+}

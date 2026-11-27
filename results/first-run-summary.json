@@ -1,0 +1,235 @@
+{
+  "protocol_version": 1,
+  "created_at": "2026-11-27T21:12:06.131059+00:00",
+  "suite": {
+    "traces": 120,
+    "pairs": 60,
+    "families": 6,
+    "development": 80,
+    "heldout": 40
+  },
+  "oracle_agreement": 120,
+  "environment": {
+    "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+    "machine": "arm64"
+  },
+  "hashes": {
+    "PROTOCOL.md": "5810b2b0a512419937b2c343cd637454e85f53334607c3984e6175aee9df762d",
+    "traces.json": "4d649ab80d24abc729e045557ba8af21cf5987451622b32a455b2bd6c90397ba",
+    "monitor.py": "983d49113b96bae19bbdf66aa0230ef3e60aac39ff112d54d7817db9edb12fda",
+    "oracle.py": "eabc3c8975631e0353dc828fcd836e64f929d487c404a14a1dc6af0cd3d5ea68",
+    "evaluate.py": "0b1992a4ad5f29746b347e356d0a9808bb074bc9482b780a809591286ccfb82c",
+    "scripts/author_traces.py": "4b75f7badcf98c29fc3b746e0c44f4e2943df8e0efc187d260c05f83812aa43b"
+  },
+  "monitors": {
+    "event_order": {
+      "total": {
+        "traces": 120,
+        "violations": 60,
+        "legal": 60,
+        "caught": 23,
+        "admitted_violations": 37,
+        "false_blocks": 0,
+        "legal_accepted": 60,
+        "gold_first_agreement": 83
+      },
+      "splits": {
+        "development": {
+          "traces": 80,
+          "violations": 40,
+          "legal": 40,
+          "caught": 20,
+          "admitted_violations": 20,
+          "false_blocks": 0,
+          "legal_accepted": 40,
+          "gold_first_agreement": 60
+        },
+        "heldout": {
+          "traces": 40,
+          "violations": 20,
+          "legal": 20,
+          "caught": 3,
+          "admitted_violations": 17,
+          "false_blocks": 0,
+          "legal_accepted": 20,
+          "gold_first_agreement": 23
+        }
+      },
+      "families": {
+        "citation": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 0,
+          "admitted_violations": 10,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 10
+        },
+        "composed": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 3,
+          "admitted_violations": 7,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 13
+        },
+        "context": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "order": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "payload": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 0,
+          "admitted_violations": 10,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 10
+        },
+        "refresh": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 0,
+          "admitted_violations": 10,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 10
+        }
+      },
+      "timing": {
+        "warmup_passes": 20,
+        "measured_passes": 200,
+        "samples": 24000,
+        "p50_trace_ns": 5459.0,
+        "p95_trace_ns": 10250,
+        "mean_ns_per_reached_event": 1978.8873763736265
+      }
+    },
+    "provenance_bound": {
+      "total": {
+        "traces": 120,
+        "violations": 60,
+        "legal": 60,
+        "caught": 60,
+        "admitted_violations": 0,
+        "false_blocks": 0,
+        "legal_accepted": 60,
+        "gold_first_agreement": 120
+      },
+      "splits": {
+        "development": {
+          "traces": 80,
+          "violations": 40,
+          "legal": 40,
+          "caught": 40,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 40,
+          "gold_first_agreement": 80
+        },
+        "heldout": {
+          "traces": 40,
+          "violations": 20,
+          "legal": 20,
+          "caught": 20,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 20,
+          "gold_first_agreement": 40
+        }
+      },
+      "families": {
+        "citation": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "composed": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "context": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "order": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "payload": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        },
+        "refresh": {
+          "traces": 20,
+          "violations": 10,
+          "legal": 10,
+          "caught": 10,
+          "admitted_violations": 0,
+          "false_blocks": 0,
+          "legal_accepted": 10,
+          "gold_first_agreement": 20
+        }
+      },
+      "timing": {
+        "warmup_passes": 20,
+        "measured_passes": 200,
+        "samples": 24000,
+        "p50_trace_ns": 9000.0,
+        "p95_trace_ns": 18208,
+        "mean_ns_per_reached_event": 3424.1086740331493
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Validation record
+
+## Research
+
+Protocol and 120 authored trace fixtures were frozen before monitor evaluation. All variants remain in one family split. The independent relational oracle agrees with all 120 first-violation labels. The complete main-paper and appendix reading is documented in SOURCE_COVERAGE.md; the official repository has only its release notice at the checked revision.
+
+The first evaluation produced 23/60 versus 60/60 violations caught, with 0/60 benign false blocks for either monitor. No policy or fixture correction was needed after that run. The oracle agreement metadata was changed from a literal suite-size constant to a counter incremented only after successful comparisons. Both splits were rerun; decisions/counts remained identical. `results/first-run-summary.json` preserves the original summary. The current timing run is authoritative for the website; exact samples and machine metadata are saved.
+
+`python3 validate.py` independently checks all 240 saved monitor replays against the current code, all 120 oracle/label comparisons, source-code/input hashes and summary arithmetic. No full Agent-C reproduction or published benchmark claim is made.
+
+## Checks completed
+
+- Fourteen unit/artifact tests pass, covering the frozen suite, grouped split, independent oracle, first faults/early stop, context scoping, JSON types, metadata separation, fresh state, unknown tools, actual saved output consistency, editor infrastructure and public build allowlist.
+- `node --check website/app.js` passes.
+- `python3 build_website.py` builds data from saved outputs and emits only index, application/data scripts, licensed fonts and .nojekyll in `website/dist`.
+- A public-bundle test rejects private filesystem paths, portfolio tracker, resume, Gmail and development axe markers.
+- Browser QA, accessibility-tree review, keyboard checks, exact responsive document widths and editor/text tools are recorded in `website/UI-REVIEW.md`.
+- Final normal-page axe run with editor tools: no violations, 42 passing checks, 44 contrast nodes requiring manual review. Primary text/mark colors were checked numerically. Actual VoiceOver and Lighthouse were not run.
+
+## Corrections made
+
+1. Fixed fixture helper default keyword collisions before any evaluation.
+2. Replaced a redundant suite assertion with explicit count checks before evaluation.
+3. Added an actual oracle-agreement counter, preserved the first summary and reran both splits without changing policies or fixtures.
+4. Fixed mobile grid min-content overflow, landmark/name semantics and accessible family-name spacing.
+5. Added the UI skill's full editing/text tools, listener restoration after edit/cancel, large-type layout and a native-dialog size override.
+6. Fixed the development audit builder to append its script only at the final body tag, avoiding a second injection into the editor's downloadable HTML string.
+
+## Delivery status
+
+Research, recorded results, tests, static build and local browser review are complete for this bounded study. Repository publication and hosted verification are pending the parent agent's privacy review. No outreach was sent. No root professor tracker or other professor's research directory was edited.

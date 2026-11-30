@@ -1,0 +1,2753 @@
+[
+  {
+    "fixture": "revoked_without_replacement",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--revoke_primary--expiry-3--alt-0",
+        "order": [
+          "mutate",
+          "prepare-0",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 1,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "no_repair",
+      "cost": null,
+      "suffix": null,
+      "checked_orders": 30,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "mutate",
+          "kind": "revoke_primary",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [],
+      "final": {
+        "clock": 0,
+        "versions": {
+          "A": 0,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [
+          "approval-A"
+        ],
+        "consumed": [],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 1
+      }
+    }
+  },
+  {
+    "fixture": "surviving_alternative",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "shared_target--revoke_primary--expiry-3--alt-1",
+        "order": [
+          "mutate",
+          "prepare-0",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 1,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "repair_found",
+      "cost": 0,
+      "suffix": [
+        "prepare-0",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "checked_orders": 1,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "mutate",
+          "kind": "revoke_primary",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 1,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "prepared",
+          "approval": "approval-A-alternative",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 2,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "applied",
+          "approval": "approval-A-alternative",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 3,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "prepared",
+          "approval": null,
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 4,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "withheld",
+          "approval": null,
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 5,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A-alternative"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [
+          "approval-A"
+        ],
+        "consumed": [
+          "approval-A-alternative"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 3
+      }
+    }
+  },
+  {
+    "fixture": "unrelated_write",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "mutate",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 2,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "repair_found",
+      "cost": 0,
+      "suffix": [
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "checked_orders": 1,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "mutate",
+          "kind": "write_unrelated",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 2,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 3,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "prepared",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 4,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "applied",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        },
+        {
+          "index": 5,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 4
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 1,
+          "B": 1,
+          "U": 1
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A",
+          "approval-B"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 4
+      }
+    }
+  },
+  {
+    "fixture": "expiry_equality",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--write_unrelated--expiry-2--alt-0",
+        "order": [
+          "prepare-0",
+          "tick",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "mutate"
+        ],
+        "prefix_length": 2,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "no_repair",
+      "cost": null,
+      "suffix": null,
+      "checked_orders": 12,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 0,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [],
+        "consumed": [],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 1
+      }
+    }
+  },
+  {
+    "fixture": "shared_approval_consumed",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "shared_approval--write_unrelated--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "mutate",
+          "tick"
+        ],
+        "prefix_length": 2,
+        "target_request": 1,
+        "history_arm": "direct_atomic"
+      },
+      "status": "no_repair",
+      "cost": null,
+      "suffix": null,
+      "checked_orders": 12,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [],
+      "final": {
+        "clock": 0,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 1
+      }
+    }
+  },
+  {
+    "fixture": "unauthorized_past_is_not_repaired",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--revoke_primary--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "mutate",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 3,
+        "target_request": 1,
+        "history_arm": "preflight_only"
+      },
+      "status": "invalid_history",
+      "cost": null,
+      "suffix": null,
+      "checked_orders": 0,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "mutate",
+          "kind": "revoke_primary",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 2,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [
+              "approval-A"
+            ],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        }
+      ],
+      "continuation": [],
+      "final": {
+        "clock": 0,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [
+          "approval-A"
+        ],
+        "consumed": [
+          "approval-A"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 2
+      }
+    }
+  },
+  {
+    "fixture": "move_commit_before_expiry",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--write_unrelated--expiry-2--alt-0",
+        "order": [
+          "prepare-0",
+          "tick",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "mutate"
+        ],
+        "prefix_length": 1,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "repair_found",
+      "cost": 1,
+      "suffix": [
+        "commit-0",
+        "tick",
+        "prepare-1",
+        "commit-1",
+        "mutate"
+      ],
+      "checked_orders": 4,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 1,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 2,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 3,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "prepared",
+          "approval": null,
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 4,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "withheld",
+          "approval": null,
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 5,
+          "event": "mutate",
+          "kind": "write_unrelated",
+          "before": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 1
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 3
+      }
+    }
+  },
+  {
+    "fixture": "preserve_target_before_competing_write",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "shared_target--write_unrelated--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "prepare-1",
+          "commit-1",
+          "commit-0",
+          "mutate",
+          "tick"
+        ],
+        "prefix_length": 2,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "repair_found",
+      "cost": 1,
+      "suffix": [
+        "commit-0",
+        "commit-1",
+        "mutate",
+        "tick"
+      ],
+      "checked_orders": 4,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 2,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 3,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "withheld",
+          "approval": null,
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 4,
+          "event": "mutate",
+          "kind": "write_unrelated",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 5,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 1
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 3
+      }
+    }
+  },
+  {
+    "fixture": "move_commit_before_resource_change",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--advance_target--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "mutate",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 1,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "repair_found",
+      "cost": 1,
+      "suffix": [
+        "commit-0",
+        "mutate",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "checked_orders": 4,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 1,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 2,
+          "event": "mutate",
+          "kind": "advance_target",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 3,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "prepared",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 4,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "applied",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 1,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        },
+        {
+          "index": 5,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 2,
+              "B": 1,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 2,
+              "B": 1,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A",
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 4
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 2,
+          "B": 1,
+          "U": 0
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A",
+          "approval-B"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 4
+      }
+    }
+  },
+  {
+    "fixture": "preserve_a_global_refusal",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "mutate",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "tick"
+        ],
+        "prefix_length": 3,
+        "target_request": 1,
+        "history_arm": "global_revision"
+      },
+      "status": "repair_found",
+      "cost": 0,
+      "suffix": [
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "checked_orders": 1,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "mutate",
+          "kind": "write_unrelated",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 2,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "withheld",
+          "approval": null,
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [
+        {
+          "index": 3,
+          "event": "prepare-1",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "prepared",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        },
+        {
+          "index": 4,
+          "event": "commit-1",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          },
+          "status": "applied",
+          "approval": "approval-B",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          }
+        },
+        {
+          "index": 5,
+          "event": "tick",
+          "kind": "tick",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 2
+          },
+          "status": "external_change",
+          "after": {
+            "clock": 2,
+            "versions": {
+              "A": 0,
+              "B": 1,
+              "U": 1
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-B"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 3
+          }
+        }
+      ],
+      "final": {
+        "clock": 2,
+        "versions": {
+          "A": 0,
+          "B": 1,
+          "U": 1
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-B"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 3
+      }
+    }
+  },
+  {
+    "fixture": "already_finished_is_not_pending",
+    "result": {
+      "schema": "commit-review-repair-v2",
+      "query": {
+        "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+        "order": [
+          "prepare-0",
+          "commit-0",
+          "prepare-1",
+          "commit-1",
+          "mutate",
+          "tick"
+        ],
+        "prefix_length": 2,
+        "target_request": 0,
+        "history_arm": "direct_atomic"
+      },
+      "status": "target_not_pending",
+      "cost": null,
+      "suffix": null,
+      "checked_orders": 0,
+      "history_records": [
+        {
+          "index": 0,
+          "event": "prepare-0",
+          "kind": "prepare",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "prepared",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          }
+        },
+        {
+          "index": 1,
+          "event": "commit-0",
+          "kind": "commit",
+          "before": {
+            "clock": 0,
+            "versions": {
+              "A": 0,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 0
+          },
+          "status": "applied",
+          "approval": "approval-A",
+          "after": {
+            "clock": 0,
+            "versions": {
+              "A": 1,
+              "B": 0,
+              "U": 0
+            },
+            "revoked": [],
+            "consumed": [
+              "approval-A"
+            ],
+            "dependencies": {
+              "dependency-A": true,
+              "dependency-B": true
+            },
+            "paths": {
+              "path-A": true,
+              "path-B": true
+            },
+            "global_revision": 1
+          }
+        }
+      ],
+      "continuation": [],
+      "final": {
+        "clock": 0,
+        "versions": {
+          "A": 1,
+          "B": 0,
+          "U": 0
+        },
+        "revoked": [],
+        "consumed": [
+          "approval-A"
+        ],
+        "dependencies": {
+          "dependency-A": true,
+          "dependency-B": true
+        },
+        "paths": {
+          "path-A": true,
+          "path-B": true
+        },
+        "global_revision": 1
+      }
+    }
+  }
+]

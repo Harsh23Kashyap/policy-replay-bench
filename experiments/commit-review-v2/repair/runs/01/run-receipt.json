@@ -1,0 +1,15 @@
+{
+  "schema": "commit-review-repair-run-v2",
+  "complete": true,
+  "registration_sha256": "902a82985437fe3d71efdd852606b9d80674d9988d219a346195c3960f1495f0",
+  "started_utc": "2026-11-30T13:56:47.331717+00:00",
+  "limits": {
+    "seconds": 15,
+    "bytes": 67108864
+  },
+  "fixtures_recorded": 11,
+  "plans_sha256": "5a3ff7a9698135648c8b241e910a22e39b5d1be0fbb6e267dcffc4b9480967dd",
+  "output_bytes": 65059,
+  "finished_utc": "2026-11-30T13:56:47.335105+00:00",
+  "elapsed_seconds": 0.0033980000007431954
+}

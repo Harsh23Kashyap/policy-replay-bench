@@ -1,0 +1,62 @@
+{
+  "schema": "commit-review-native-qa-progress-v2",
+  "status": "in_progress",
+  "browser_parity": {
+    "schedules": 12960,
+    "event_transitions": 311040,
+    "repair_fixtures": 11
+  },
+  "first_axe_own_violations": [
+    "landmark-complementary-is-top-level",
+    "scrollable-region-focusable"
+  ],
+  "corrected_axe": {
+    "light": {
+      "own_violations": 0,
+      "extension_violation_categories": [
+        "button-name",
+        "html-has-lang"
+      ],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "nodes": 23
+        },
+        {
+          "rule": "frame-tested",
+          "nodes": 1
+        }
+      ]
+    },
+    "dark": {
+      "own_violations": 0,
+      "extension_violation_categories": [
+        "button-name",
+        "html-has-lang"
+      ],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "nodes": 23
+        },
+        {
+          "rule": "frame-tested",
+          "nodes": 1
+        }
+      ]
+    }
+  },
+  "manual_gaps": [
+    "Actual screen-reader speech",
+    "Actual OS reduced-motion setting",
+    "23 color-contrast incomplete nodes per expanded report",
+    "Browser extension frame incomplete"
+  ],
+  "remaining": [
+    "Final source integrity native smoke",
+    "Remaining keyboard and Markdown export checks",
+    "Publication and exact-head CI",
+    "Actual artifact and hosted-byte equality",
+    "First official mobile/desktop performance"
+  ]
+}

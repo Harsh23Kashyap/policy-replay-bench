@@ -1,5 +1,6 @@
 """Build the additive commit-review site without changing baseline artifacts."""
 import argparse
+import base64
 import hashlib
 import json
 from pathlib import Path
@@ -11,6 +12,14 @@ ROOT=Path(__file__).resolve().parents[1]
 PRIMARY=ROOT/'experiments/commit-review-v2'
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def read(path):return json.loads(path.read_text())
+def render_index(data):
+    template=(ROOT/'ui-src/template.html').read_text().replace('/* REVIEW_CSS */',(ROOT/'ui-src/review.css').read_text()).replace('<!-- REVIEW_EDITOR -->',(ROOT/'ui-src/review-editor.html').read_text()).replace('<title>','<meta name="review-data-sha256" content="'+sha(data)+'"><title>',1)
+    for name in ['review-app.mjs','review-editor.mjs']:
+        integrity='sha384-'+base64.b64encode(hashlib.sha384((ROOT/'ui-src'/name).read_bytes()).digest()).decode()
+        template=template.replace('src="'+name+'"','src="'+name+'" integrity="'+integrity+'" crossorigin="anonymous"')
+    integrity='sha384-'+base64.b64encode(hashlib.sha384((ROOT/'ui-src/review-model.mjs').read_bytes()).digest()).decode()
+    return template.replace('</head>','<link rel="modulepreload" href="review-model.mjs" integrity="'+integrity+'" crossorigin="anonymous"></head>')
+
 def build(output):
     sys.path.insert(0,str(PRIMARY/'repair'))
     from validate_repair import validate
@@ -34,8 +43,7 @@ def build(output):
     payload={'schema':'commit-review-application-v2','conditions':read(PRIMARY/'cohort.json')['conditions'],'fixtures':fixtures,'provenance':provenance}
     data=output/'review-data.json';data.write_text(json.dumps(payload,separators=(',',':'))+'\n')
     for name in ['review.css','review-model.mjs','review-app.mjs','review-editor.mjs']:shutil.copy2(ROOT/'ui-src'/name,output/name)
-    template=(ROOT/'ui-src/template.html').read_text().replace('/* REVIEW_CSS */',(ROOT/'ui-src/review.css').read_text()).replace('<!-- REVIEW_EDITOR -->',(ROOT/'ui-src/review-editor.html').read_text()).replace('<title>','<meta name="review-data-sha256" content="'+sha(data)+'"><title>',1)
-    (output/'index.html').write_text(template)
+    (output/'index.html').write_text(render_index(data))
     (output/'build-receipt.json').write_text(json.dumps({'provenance':provenance,'files':{str(p.relative_to(output)):sha(p) for p in sorted(output.rglob('*')) if p.is_file()}},indent=2)+'\n')
     print(json.dumps({'output':str(output),'runtime_files':len(list(output.rglob('*'))),'parity':parity}))
 if __name__=='__main__':

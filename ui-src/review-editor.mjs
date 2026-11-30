@@ -12,7 +12,18 @@ function remember(){if(tab==='content')contentCache=$('source-area').value;else 
 function update(){$('source-area').value=tab==='content'?contentCache:styleCache;$('source-content').setAttribute('aria-pressed',String(tab==='content'));$('source-css').setAttribute('aria-pressed',String(tab==='styles'));}
 for(const [id,value]of[['source-content','content'],['source-css','styles']])$(id).addEventListener('click',()=>{remember();tab=value;update();});
 $('source-apply').addEventListener('click',()=>{remember();root.innerHTML=contentCache;$('ui-page-styles').textContent=styleCache;restoreValues();disable();modal.close();});
-$('edit-download').addEventListener('click',()=>{const clone=document.documentElement.cloneNode(true);clone.querySelector('#ui-content').contentEditable='false';clone.querySelector('#ui-edit-bar').hidden=true;clone.querySelector('#ui-editor-modal').removeAttribute('open');const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='policy-replay-edited.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+$('edit-download').addEventListener('click',()=>{
+  const clone=document.documentElement.cloneNode(true);
+  clone.querySelector('#ui-content').contentEditable='false';
+  for(const selector of ['script','#ui-toolbar','#ui-edit-bar','#ui-editor-modal'])for(const el of clone.querySelectorAll(selector))el.remove();
+  const current=[...document.querySelectorAll('input,select,textarea')],copied=[...clone.querySelectorAll('input,select,textarea')];
+  for(let i=0;i<copied.length;i++){const el=copied[i],value=current.find(x=>x.id===el.id)?.value??el.value;const p=document.createElement('pre');p.textContent=value;el.replaceWith(p);}
+  for(const el of clone.querySelectorAll('button'))el.remove();
+  for(const el of clone.querySelectorAll('[data-review-disabled]'))el.removeAttribute('data-review-disabled');
+  const base=document.createElement('base');base.href=location.href;clone.querySelector('head').prepend(base);
+  const note=document.createElement('p');note.className='section';note.textContent='Static edited snapshot. Open the original page to run a schedule review. Scientific source files remain unchanged.';clone.querySelector('body').prepend(note);
+  const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='policy-replay-edited.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
 
 document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='e'){event.preventDefault();start();}else if(event.key==='Escape'&&editing&&!modal.open){event.preventDefault();cancel();}});
 root.addEventListener('click',event=>{if(editing&&event.target.closest('a'))event.preventDefault();},true);

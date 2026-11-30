@@ -1,6 +1,6 @@
 # Commit-review upgrade
 
-The upgrade adds an evidence-bound schedule review application while preserving the original 120-trace study and its 42 sealed files. The public upgrade is not yet published; use the local preview until the release gates are recorded.
+The upgrade adds an evidence-bound schedule review application while preserving the original 120-trace study and its 42 sealed files. Publication status is recorded separately in the release evidence; a local build alone does not establish hosting.
 
 The primary finite study evaluated 12,960 authored schedules. Direct and certificate atomic controls agree on all recorded states and decisions, each applying 9,356 authorized effects and no unauthorized effects. Cached preflight applies 8,128 unauthorized effects; the broader global-revision control withholds 3,898 opportunities despite current complete authority in its own state. These are established authorization tradeoffs in an authored simulation, not a new mechanism or a deployment safety rate. See experiments/commit-review-v2/FINDINGS.md and GAP.md for attribution and limits.
 
@@ -30,4 +30,4 @@ The corrected whole-document expanded checks in light and dark themes report zer
 
 The default reading page measures about 1,170 CSS px on a 1200px-wide viewport and 1,468px on a 390px-wide viewport. The primary action ends at about 478px and 605px respectively. The phone toolbar collapses to a separate Tools control so it does not cover that action. Detailed methods, full tables and provenance expand on demand.
 
-Native final source-integrity smoke, remaining keyboard/export checks, publication, exact-head CI, actual Pages-artifact and hosted-byte equality, and first official performance measurements remain delivery gates. No outreach was sent. Work was prepared with Codex assistance. Authored code and fixtures retain the repository MIT license; font licenses are preserved. Design guidance credits Unslop by Damir Sokolovsky, CC BY 4.0.
+Native source-integrity loading, skip-link focus, Markdown export, motion-off restart and receipt-copy feedback have been checked. Publication, exact-head CI, actual Pages-artifact and hosted-byte equality, and first official performance measurements remain separate delivery gates. No outreach was sent. Work was prepared with Codex assistance. Authored code and fixtures retain the repository MIT license; font licenses are preserved. Design guidance credits Unslop by Damir Sokolovsky, CC BY 4.0.

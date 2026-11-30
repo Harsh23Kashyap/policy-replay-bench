@@ -34,3 +34,5 @@ handle.addEventListener('pointermove',event=>{if(origin)position(origin.left+eve
 handle.addEventListener('keydown',event=>{const delta={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[event.key];if(delta){event.preventDefault();position(tools.offsetLeft+delta[0],tools.offsetTop+delta[1]);}});
 
 $('tool-toggle').addEventListener('click',()=>{const closed=$('ui-toolbar').classList.toggle('tools-collapsed');$('tool-toggle').setAttribute('aria-expanded',String(!closed));$('tool-toggle').setAttribute('aria-label',closed?'Show page tools':'Hide page tools');$('tool-toggle').textContent=closed?'Tools':'Close tools';});
+
+window.addEventListener('resize',()=>{if(tools.style.left)position(tools.offsetLeft,tools.offsetTop);});

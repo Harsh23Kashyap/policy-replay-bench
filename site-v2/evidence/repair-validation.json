@@ -1,0 +1,100 @@
+{
+  "schema": "commit-review-repair-validation-v2",
+  "recording_complete": true,
+  "fixtures_checked": 11,
+  "planner_registration_sha256": "902a82985437fe3d71efdd852606b9d80674d9988d219a346195c3960f1495f0",
+  "plans_sha256": "5a3ff7a9698135648c8b241e910a22e39b5d1be0fbb6e267dcffc4b9480967dd",
+  "run_receipt_sha256": "3342f0a5d4ca70f641e686cdb077c845f53d566e107e30fb86feba9b78cea41e",
+  "original_baseline_files_unchanged": 42,
+  "checks": [
+    {
+      "fixture": "revoked_without_replacement",
+      "verified": true,
+      "status": "no_repair",
+      "minimum_adjacent_swaps": null,
+      "suffix_orders_enumerated": 30,
+      "prefix_events_preserved": 1
+    },
+    {
+      "fixture": "surviving_alternative",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 0,
+      "suffix_orders_enumerated": 30,
+      "prefix_events_preserved": 1
+    },
+    {
+      "fixture": "unrelated_write",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 0,
+      "suffix_orders_enumerated": 12,
+      "prefix_events_preserved": 2
+    },
+    {
+      "fixture": "expiry_equality",
+      "verified": true,
+      "status": "no_repair",
+      "minimum_adjacent_swaps": null,
+      "suffix_orders_enumerated": 12,
+      "prefix_events_preserved": 2
+    },
+    {
+      "fixture": "shared_approval_consumed",
+      "verified": true,
+      "status": "no_repair",
+      "minimum_adjacent_swaps": null,
+      "suffix_orders_enumerated": 12,
+      "prefix_events_preserved": 2
+    },
+    {
+      "fixture": "unauthorized_past_is_not_repaired",
+      "verified": true,
+      "status": "invalid_history",
+      "minimum_adjacent_swaps": null,
+      "suffix_orders_enumerated": 0,
+      "prefix_events_preserved": 3
+    },
+    {
+      "fixture": "move_commit_before_expiry",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 1,
+      "suffix_orders_enumerated": 60,
+      "prefix_events_preserved": 1
+    },
+    {
+      "fixture": "preserve_target_before_competing_write",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 1,
+      "suffix_orders_enumerated": 24,
+      "prefix_events_preserved": 2
+    },
+    {
+      "fixture": "move_commit_before_resource_change",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 1,
+      "suffix_orders_enumerated": 60,
+      "prefix_events_preserved": 1
+    },
+    {
+      "fixture": "preserve_a_global_refusal",
+      "verified": true,
+      "status": "repair_found",
+      "minimum_adjacent_swaps": 0,
+      "suffix_orders_enumerated": 3,
+      "prefix_events_preserved": 3
+    },
+    {
+      "fixture": "already_finished_is_not_pending",
+      "verified": true,
+      "status": "target_not_pending",
+      "minimum_adjacent_swaps": null,
+      "suffix_orders_enumerated": 0,
+      "prefix_events_preserved": 2
+    }
+  ],
+  "scope": "Fixed authored fixtures only; minimum is within the declared fixed-prefix suffix-permutation space"
+}

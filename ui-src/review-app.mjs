@@ -58,7 +58,7 @@ function renderStep(){
   renderDiagram();
   if(step===0){$('state-title').textContent='Before the first event';$('state-explanation').textContent=`The first ${query.prefix_length} events form the fixed past for repair. Step through this policy, then ask about request ${query.target_request}.`;$('candidate-reasons').replaceChildren();$('state-json').textContent=JSON.stringify(condition().initial,null,2);}
   else{const record=records[step-1],info=inspect(condition(),record);$('state-title').textContent=`${record.event} · ${record.status.replaceAll('_',' ')}`;$('state-explanation').textContent=info.explanation;$('state-explanation').className=info.authorized===false?'bad':'';$('candidate-reasons').replaceChildren(...info.candidates.map(c=>text('p',`${c.approval}: ${c.reasons.length?c.reasons.join('; '):'complete current authority'}`,c.reasons.length?'small':'good')));$('state-json').textContent=JSON.stringify(record,null,2);}
-  if(step===6)stop();
+  if(step===6)stop();else if(!motion)$('play').textContent='Show next event';else if(!timer&&$('play').textContent!=='Pause events')$('play').textContent=step>0?'Resume events':'Play six events';
 }
 function renderDiagram(){
   const svg=$('diagram'),ns='http://www.w3.org/2000/svg';svg.replaceChildren();const add=(tag,attrs,value)=>{const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(value)e.textContent=value;svg.append(e);return e;};

@@ -1,6 +1,6 @@
 {
   "schema": "commit-review-native-qa-progress-v2",
-  "status": "in_progress",
+  "status": "local_native_qa_complete_with_explicit_manual_gaps",
   "browser_parity": {
     "schedules": 12960,
     "event_transitions": 311040,
@@ -53,10 +53,19 @@
     "Browser extension frame incomplete"
   ],
   "remaining": [
-    "Final source integrity native smoke",
-    "Remaining keyboard and Markdown export checks",
-    "Publication and exact-head CI",
-    "Actual artifact and hosted-byte equality",
+    "Exact-head publication CI",
+    "Actual artifact/local/hosted byte equality",
+    "Hosted native smoke",
     "First official mobile/desktop performance"
+  ],
+  "final_native_additions": [
+    "Motion-off restart and static-step labels",
+    "Selected fixed-event and selected-button hover readability",
+    "WYSIWYG bold/italic/undo reflected in source and cancel restoration",
+    "Source style tab",
+    "Direct prefix/target/history edits with impossible and unsafe-history repair outcomes",
+    "Pointer toolbar drag and phone resize reachability",
+    "Tablet layout",
+    "Receipt copy feedback"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "schema": "commit-review-repair-registration-v2",
+  "status": "frozen_before_planner_evaluation",
+  "frozen_utc": "2026-11-30T13:56:37.774616+00:00",
+  "primary_registration_sha256": "f965057833a6813fc1229dbda29685c90ae4748a81a7eaa79449fe2b830af60b",
+  "files": {
+    "PROTOCOL.md": "918e5bc2de7eca655e906ca4bf804ee11e93f582a5e45cab1fb8ce8d52e45ab7",
+    "check_plan.py": "eb8d5f0a55a1e486f8da1f09854d165061fbf391b767ce5b0b8c70846d1fe7ab",
+    "planner.py": "ef689d43f2c83f826e1de66948005c5f94a3ed26303a2f08e6262cc27a90c495",
+    "run_repair.py": "67c72a9b3e17e7ca6b5e638ef5ec19e600ab2127bbbdbd54a014475c862521cf",
+    "supplementary-fixtures.json": "af66100ac957287a61f5e4327e5b1cb07dbdd1a525e264b44057c57e18f842fd",
+    "validate_repair.py": "77df76452c06056b645cdabecb8768de4ec1f5fb9cfe36756ad278da64e03f97"
+  },
+  "fixtures": 11,
+  "limits": {
+    "seconds": 15,
+    "bytes": 67108864
+  }
+}

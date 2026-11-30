@@ -6,3 +6,6 @@
 
 #tool-toggle{display:none}@media(max-width:600px){#tool-toggle{display:block}#ui-toolbar.tools-collapsed>*:not(#tool-toggle){display:none}#ui-toolbar{bottom:8px;right:8px}#ui-toolbar output{align-self:center;font-size:14px}}
 .workspace>*{min-width:0}.query select,.query textarea,.query input{min-width:0;max-width:100%}.review,.section,details{min-width:0}.review p,.query p,.query label{overflow-wrap:anywhere}.large-type .opening,.large-type .workspace{grid-template-columns:minmax(0,1fr)}@media(max-width:800px){.workspace,.opening{grid-template-columns:minmax(0,1fr)}}
+
+.diagram .node.past.active{fill:var(--selected);stroke:var(--accent)}
+button[aria-pressed="true"]:hover:not(:disabled){background:var(--ink);color:var(--paper);border-color:var(--accent)}

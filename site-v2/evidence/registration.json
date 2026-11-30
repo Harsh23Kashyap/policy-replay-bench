@@ -1,0 +1,34 @@
+{
+  "status": "frozen_before_scoring",
+  "registered_utc": "2026-11-30T13:45:40.711769+00:00",
+  "scope": "Primary12960schedule deterministic integration. No full-cohort control run yet. Authored boundary checks only; planner remains unrun.",
+  "baseline_head": "dfbadc281154ad16dda9ad13aed455f18370a773",
+  "files": {
+    "GAP.md": "4ec7b4be26faf42543958bd60f0a3b3da93a9926346ee7be4162319b37396f06",
+    "PROTOCOL.md": "b378f8488e8121ed77fb7d87fefdfb0d7718043943ba8e5432cb0a494d151bf0",
+    "analysis.py": "e2b3a50bb78db781ef2662963fbdd6d085fdb7dc61a4935382e55c72191ea71f",
+    "check_replay.py": "7a1ebc23f603dc344fbc7fce94418e9c9562e92cc67e987bc7a774b91e83d0e7",
+    "cohort.json": "794100fe900edc7c1999b92385d0d9023f8b22fcd9c2b303ab36d9de4b4f3693",
+    "cohort.py": "70a6771d5ca53035ad4265a8a034fd6868f21ed3597de499da47f366e789906f",
+    "controls.py": "a65e7db09389b6579c06400d05db0a8b7502bef76bdec855e26c56dca56ad7fd",
+    "inputs.py": "8c9898df9a406e4eb14fb00923b7df5dc3f34799ad28991e0f3a84d6bc117543",
+    "original-seals.json": "58c6dc343835ba132be2c2ffd4561e3ef300e6b3883e8dcd28d8f7cc51aa1687",
+    "reference.py": "100b0917560593fe95f46c66d78b7f15e56178a5423a8654db341d25fbd78f1f",
+    "repair-fixtures.json": "a263425289e345cdce88a92282d4097f21b12ebd8a2aab2940af15dd2067453f",
+    "run_study.py": "3972791d46ee87e1ec442f5b77381bc8c41acb5e107e98107d000fe448397a7d",
+    "test_cohort.py": "99c22612b5f3990284e7f63a5eca81b78157765fc55ba5ebb422da77060f6afa",
+    "test_controls.py": "1b1a71053ce83555a62a15d7eb0620c4a23f52a8d69bb1e7fecb01aea7d69fb2",
+    "test_reference.py": "b488a993b6f3f89a9c5a782e7f6ffa7c2b7428ab2de1aa5b407e55b745bcb510",
+    "test_run_boundary.py": "7661dbc3c61a14aee7b2a3d0dfde2ee42b0aa8ebd8b736439091edcdac95f4b7",
+    "test_validation.py": "4a8e5deb077d022174e34a25f206178c9aa1ad07c953f074b68b028fc290967f",
+    "validate_run.py": "c39ed36bce7f03185edeec7e391cc802677a458f8f8868ec61e0095a9c4a5a78"
+  },
+  "pre_registration_checks": {
+    "boundary_tests_passed": 26,
+    "cohort_conditions": 72,
+    "orders_per_condition": 180,
+    "schedules": 12960,
+    "repair_fixtures_authored": 6,
+    "original_baseline_files_unchanged": 42
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "provenance": {
+    "primary_registration_sha256": "f965057833a6813fc1229dbda29685c90ae4748a81a7eaa79449fe2b830af60b",
+    "repair_registration_sha256": "902a82985437fe3d71efdd852606b9d80674d9988d219a346195c3960f1495f0",
+    "primary_validation_sha256": "7f37fa9851e48feb03fb1e6420f8de3be8f926fbe0eaa9378a6fa44d3d81ddf1",
+    "repair_validation_sha256": "541a96958d7f37768a0aea4fd4bb6a5b82fcf37814323a53fb8fb5ff1e16b221",
+    "browser_model_sha256": "6162da9de2e64dbee20a1e01a7ea24c310f23d1def325ba7ce09ed3f9aa2bbff",
+    "browser_app_sha256": "3957ee3ba7fc58c0e7f7c3c24d8d3587f25b2f161cd3325ff91fa93f575d7664",
+    "browser_parity": {
+      "saved_schedules_matched": 12960,
+      "saved_event_transitions_matched": 311040,
+      "saved_repair_fixtures_matched": 11,
+      "invalid_order_checks": 4
+    },
+    "original_baseline_files_unchanged": 42
+  },
+  "files": {
+    "baseline/app.js": "98d908d7e3bd0f662cb786329f949311a1d96a893612fb046414e16a614db1df",
+    "baseline/data.js": "b326d889b186eaf6703bd5040bb7f2b4a8cb7b6852b6d38ef3580af10ff86976",
+    "baseline/fonts/ibm-plex-mono-OFL.txt": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+    "baseline/fonts/libre-franklin-OFL.txt": "d7b2fe0ec746c8a34494bde36c0d13d1a9b8d1aa31eeb8b822593bde9ad8c406",
+    "baseline/fonts/libre-franklin.woff2": "d21d1545591ddfa2ce9c208879298e9086b1a8dba7c81d50b686c70a259e91e8",
+    "baseline/fonts/mono.woff2": "acf7e41e6aed71961a802c20f33239d43a35d308a269fc1174cffb193aac8983",
+    "baseline/index.html": "022c90b579d4611626103f0d077283f3fd32fa0af5a4af2e7740cf08a104d1ad",
+    "evidence/FINDINGS.md": "04d2025700db675037b79fca81f23aed90d04878b9f635606d58f6aaca3d121a",
+    "evidence/GAP.md": "4ec7b4be26faf42543958bd60f0a3b3da93a9926346ee7be4162319b37396f06",
+    "evidence/PROTOCOL.md": "b378f8488e8121ed77fb7d87fefdfb0d7718043943ba8e5432cb0a494d151bf0",
+    "evidence/independent-validation.json": "7f37fa9851e48feb03fb1e6420f8de3be8f926fbe0eaa9378a6fa44d3d81ddf1",
+    "evidence/registration.json": "f965057833a6813fc1229dbda29685c90ae4748a81a7eaa79449fe2b830af60b",
+    "evidence/repair-FINDINGS.md": "fe6d645b7a6470235a9af6a8b16a9ad7b790ff756ab448242d65b5726db8b0b5",
+    "evidence/repair-PROTOCOL.md": "918e5bc2de7eca655e906ca4bf804ee11e93f582a5e45cab1fb8ce8d52e45ab7",
+    "evidence/repair-registration.json": "902a82985437fe3d71efdd852606b9d80674d9988d219a346195c3960f1495f0",
+    "evidence/repair-run-receipt.json": "3342f0a5d4ca70f641e686cdb077c845f53d566e107e30fb86feba9b78cea41e",
+    "evidence/repair-validation.json": "541a96958d7f37768a0aea4fd4bb6a5b82fcf37814323a53fb8fb5ff1e16b221",
+    "evidence/run-receipt.json": "032608651cfb8bf53b760cfacecb9793bcbcf8353ec256012fa65a090e5c89b4",
+    "fonts/ibm-plex-mono-OFL.txt": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+    "fonts/libre-franklin-OFL.txt": "d7b2fe0ec746c8a34494bde36c0d13d1a9b8d1aa31eeb8b822593bde9ad8c406",
+    "fonts/libre-franklin.woff2": "d21d1545591ddfa2ce9c208879298e9086b1a8dba7c81d50b686c70a259e91e8",
+    "fonts/mono.woff2": "acf7e41e6aed71961a802c20f33239d43a35d308a269fc1174cffb193aac8983",
+    "index.html": "2517a13250cf5056cad38c8591eadddf21b3fa2059284615f4dd60959a1982bb",
+    "review-app.mjs": "3957ee3ba7fc58c0e7f7c3c24d8d3587f25b2f161cd3325ff91fa93f575d7664",
+    "review-data.json": "d6bfc6ab87c2a5c3c32befad2e1d0e178ae86fdc79e104e606d9a5187a643af5",
+    "review-editor.mjs": "3dc89fd92d0b36e742a72739609cdad3b9aeb8d2b1d5c2a31a57410d27d94362",
+    "review-model.mjs": "6162da9de2e64dbee20a1e01a7ea24c310f23d1def325ba7ce09ed3f9aa2bbff",
+    "review.css": "aea1c7105eba064574f299689723124c790ee29ecfc4eef7204181b48d997678"
+  }
+}

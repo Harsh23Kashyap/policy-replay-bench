@@ -10,6 +10,8 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 PRIMARY=ROOT/'experiments/commit-review-v2'
+BASELINE_RUNTIME=['index.html','app.js','data.js']
+FONT_FILES=['libre-franklin.woff2','mono.woff2','libre-franklin-OFL.txt','ibm-plex-mono-OFL.txt']
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def read(path):return json.loads(path.read_text())
 def render_index(data):
@@ -34,8 +36,12 @@ def build(output):
     if parity['saved_schedules_matched']!=12960 or parity['saved_repair_fixtures_matched']!=11:raise ValueError('Browser parity incomplete')
     if output.exists():raise ValueError('Use a fresh build directory')
     output.mkdir(parents=True)
-    shutil.copytree(ROOT/'website',output/'baseline')
-    shutil.copytree(ROOT/'website/fonts',output/'fonts')
+    (output/'baseline/fonts').mkdir(parents=True)
+    (output/'fonts').mkdir()
+    for name in BASELINE_RUNTIME:shutil.copy2(ROOT/'website'/name,output/'baseline'/name)
+    for name in FONT_FILES:
+        shutil.copy2(ROOT/'website/fonts'/name,output/'baseline/fonts'/name)
+        shutil.copy2(ROOT/'website/fonts'/name,output/'fonts'/name)
     fixtures=read(PRIMARY/'repair-fixtures.json')['fixtures']+read(PRIMARY/'repair/supplementary-fixtures.json')['fixtures']
     evidence=output/'evidence';evidence.mkdir()
     for source,name in [('FINDINGS.md','FINDINGS.md'),('PROTOCOL.md','PROTOCOL.md'),('GAP.md','GAP.md'),('registration.json','registration.json'),('runs/01/run-receipt.json','run-receipt.json'),('runs/01/independent-validation.json','independent-validation.json'),('repair/FINDINGS.md','repair-FINDINGS.md'),('repair/PROTOCOL.md','repair-PROTOCOL.md'),('repair/registration.json','repair-registration.json'),('repair/runs/01/run-receipt.json','repair-run-receipt.json'),('repair/runs/01/independent-validation.json','repair-validation.json')]:shutil.copy2(PRIMARY/source,evidence/name)
@@ -45,6 +51,6 @@ def build(output):
     for name in ['review.css','review-model.mjs','review-app.mjs','review-editor.mjs']:shutil.copy2(ROOT/'ui-src'/name,output/name)
     (output/'index.html').write_text(render_index(data))
     (output/'build-receipt.json').write_text(json.dumps({'provenance':provenance,'files':{str(p.relative_to(output)):sha(p) for p in sorted(output.rglob('*')) if p.is_file()}},indent=2)+'\n')
-    print(json.dumps({'output':str(output),'runtime_files':len(list(output.rglob('*'))),'parity':parity}))
+    print(json.dumps({'output':str(output),'runtime_files':sum(p.is_file()for p in output.rglob('*')),'parity':parity}))
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,required=True);build(parser.parse_args().output.resolve())

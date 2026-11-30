@@ -1,0 +1,38 @@
+name: Validate and publish commit-review upgrade
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: '22'
+      - run: python3 -m unittest discover -s experiments/commit-review-v2 -p 'test_*.py' -v
+      - run: node --check ui-src/review-app.mjs
+      - run: node --check ui-src/review-editor.mjs
+      - run: python3 scripts/verify_upgrade_release.py --site site-v2
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: site-v2
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

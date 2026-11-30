@@ -1,0 +1,2794 @@
+{
+  "schema": "commit-review-validation-v2",
+  "recording_complete": true,
+  "original_files_unchanged": 42,
+  "registration_sha256": "f965057833a6813fc1229dbda29685c90ae4748a81a7eaa79449fe2b830af60b",
+  "cohort_sha256": "794100fe900edc7c1999b92385d0d9023f8b22fcd9c2b303ab36d9de4b4f3693",
+  "records_sha256": "6fa18434e9897a4670c3d0bf6ec05aa991be1096e88ad4a29e83049b457d9ea1",
+  "run_receipt_sha256": "032608651cfb8bf53b760cfacecb9793bcbcf8353ec256012fa65a090e5c89b4",
+  "analysis": {
+    "scope": "All schedules in a fixed authored finite universe; not independent samples or deployment rates",
+    "schedules": 12960,
+    "atomic_replays_equal": 12960,
+    "atomic_replays_different": 0,
+    "arms": {
+      "direct_atomic": {
+        "schedules": 12960,
+        "events_checked": 77760,
+        "policy_mismatches": 0,
+        "authorized_commits": 9356,
+        "unauthorized_commits": 0,
+        "withheld_commits": 16564,
+        "withheld_with_current_authority": 0
+      },
+      "certificate_atomic": {
+        "schedules": 12960,
+        "events_checked": 77760,
+        "policy_mismatches": 0,
+        "authorized_commits": 9356,
+        "unauthorized_commits": 0,
+        "withheld_commits": 16564,
+        "withheld_with_current_authority": 0
+      },
+      "preflight_only": {
+        "schedules": 12960,
+        "events_checked": 77760,
+        "policy_mismatches": 0,
+        "authorized_commits": 8920,
+        "unauthorized_commits": 8128,
+        "withheld_commits": 8872,
+        "withheld_with_current_authority": 0
+      },
+      "global_revision": {
+        "schedules": 12960,
+        "events_checked": 77760,
+        "policy_mismatches": 0,
+        "authorized_commits": 6217,
+        "unauthorized_commits": 0,
+        "withheld_commits": 19703,
+        "withheld_with_current_authority": 3898
+      }
+    },
+    "conditions": {
+      "shared_approval--revoke_primary--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--revoke_primary--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 66,
+          "unauthorized_commits": 150,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--revoke_primary--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--revoke_primary--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 168,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_approval--advance_target--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--advance_target--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--advance_target--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--advance_target--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--withdraw_dependency--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--withdraw_dependency--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--withdraw_dependency--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--withdraw_dependency--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--cancel_path--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--cancel_path--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--cancel_path--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--cancel_path--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--write_unrelated--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--write_unrelated--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--write_unrelated--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 120,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_approval--write_unrelated--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 120,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_approval--revoke_second--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_approval--revoke_second--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 66,
+          "unauthorized_commits": 150,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--revoke_second--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_approval--revoke_second--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 168,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_target--revoke_primary--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--revoke_primary--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 75,
+          "unauthorized_commits": 141,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_target--revoke_primary--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--revoke_primary--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 144,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_target--advance_target--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_target--advance_target--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 120,
+          "withheld_commits": 192,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 48,
+          "unauthorized_commits": 0,
+          "withheld_commits": 312,
+          "withheld_with_current_authority": 0
+        }
+      },
+      "shared_target--advance_target--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_target--advance_target--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_target--withdraw_dependency--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--withdraw_dependency--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--withdraw_dependency--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--withdraw_dependency--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--cancel_path--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--cancel_path--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--cancel_path--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--cancel_path--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--write_unrelated--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_target--write_unrelated--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 0,
+          "withheld_commits": 276,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 84,
+          "unauthorized_commits": 132,
+          "withheld_commits": 144,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 0,
+          "withheld_commits": 290,
+          "withheld_with_current_authority": 22
+        }
+      },
+      "shared_target--write_unrelated--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 120,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_target--write_unrelated--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 120,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 132,
+          "unauthorized_commits": 0,
+          "withheld_commits": 228,
+          "withheld_with_current_authority": 124
+        }
+      },
+      "shared_target--revoke_second--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--revoke_second--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 74,
+          "unauthorized_commits": 0,
+          "withheld_commits": 286,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 70,
+          "unauthorized_commits": 124,
+          "withheld_commits": 166,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 62,
+          "unauthorized_commits": 0,
+          "withheld_commits": 298,
+          "withheld_with_current_authority": 12
+        }
+      },
+      "shared_target--revoke_second--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "shared_target--revoke_second--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 180,
+          "unauthorized_commits": 0,
+          "withheld_commits": 180,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 108,
+          "withheld_commits": 96,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 111,
+          "unauthorized_commits": 0,
+          "withheld_commits": 249,
+          "withheld_with_current_authority": 82
+        }
+      },
+      "disjoint_targets--revoke_primary--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--revoke_primary--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 105,
+          "unauthorized_commits": 135,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 78,
+          "unauthorized_commits": 0,
+          "withheld_commits": 282,
+          "withheld_with_current_authority": 42
+        }
+      },
+      "disjoint_targets--revoke_primary--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--revoke_primary--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 300,
+          "unauthorized_commits": 60,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 0,
+          "withheld_commits": 204,
+          "withheld_with_current_authority": 204
+        }
+      },
+      "disjoint_targets--advance_target--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--advance_target--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--advance_target--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--advance_target--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--withdraw_dependency--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--withdraw_dependency--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--withdraw_dependency--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--withdraw_dependency--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--cancel_path--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--cancel_path--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--cancel_path--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--cancel_path--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--write_unrelated--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 120,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 78,
+          "unauthorized_commits": 0,
+          "withheld_commits": 282,
+          "withheld_with_current_authority": 42
+        }
+      },
+      "disjoint_targets--write_unrelated--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 0,
+          "withheld_commits": 240,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 120,
+          "unauthorized_commits": 120,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 78,
+          "unauthorized_commits": 0,
+          "withheld_commits": 282,
+          "withheld_with_current_authority": 42
+        }
+      },
+      "disjoint_targets--write_unrelated--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 0,
+          "withheld_commits": 204,
+          "withheld_with_current_authority": 204
+        }
+      },
+      "disjoint_targets--write_unrelated--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 360,
+          "unauthorized_commits": 0,
+          "withheld_commits": 0,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 156,
+          "unauthorized_commits": 0,
+          "withheld_commits": 204,
+          "withheld_with_current_authority": 204
+        }
+      },
+      "disjoint_targets--revoke_second--expiry-2--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--revoke_second--expiry-2--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 0,
+          "withheld_commits": 270,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 90,
+          "unauthorized_commits": 120,
+          "withheld_commits": 150,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 67,
+          "unauthorized_commits": 0,
+          "withheld_commits": 293,
+          "withheld_with_current_authority": 23
+        }
+      },
+      "disjoint_targets--revoke_second--expiry-3--alt-0": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      },
+      "disjoint_targets--revoke_second--expiry-3--alt-1": {
+        "direct_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "certificate_atomic": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 0,
+          "withheld_commits": 120,
+          "withheld_with_current_authority": 0
+        },
+        "preflight_only": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 240,
+          "unauthorized_commits": 60,
+          "withheld_commits": 60,
+          "withheld_with_current_authority": 0
+        },
+        "global_revision": {
+          "schedules": 180,
+          "events_checked": 1080,
+          "policy_mismatches": 0,
+          "authorized_commits": 123,
+          "unauthorized_commits": 0,
+          "withheld_commits": 237,
+          "withheld_with_current_authority": 117
+        }
+      }
+    },
+    "first_disagreements": []
+  },
+  "all_controls_follow_spec": true,
+  "primary_target_met": true
+}

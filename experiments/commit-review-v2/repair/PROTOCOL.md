@@ -1,0 +1,9 @@
+# Fixed-prefix schedule repair evaluation
+
+This is a separate prospective evaluation after the primary schedule study. No planner fixture has been executed before this registration. The six primary-frozen fixtures are retained unchanged; five additional fixtures were authored before evaluation to cover three one-swap repairs, preservation of an earlier global-policy refusal, and an already-finished target. Expected outcomes are authored checks, not empirical prevalence estimates.
+
+The fixed prefix, its policy decisions, and its effects are immutable. Only existing remaining events may be permuted, preserving prepare-before-commit for each request. No approval, effect, request, event, permission, expiry, or resource version may be invented, deleted, or edited. The continuation uses current atomic authorization. The selected pending request must complete; another request may be refused. Unsafe past effects yield invalid_history; a target commit already in the prefix yields target_not_pending. Neither case can be repaired by rewriting history.
+
+Breadth-first adjacent swaps minimize Kendall inversion distance from the original suffix; equal minima use lexical event-ID order. A separately implemented exhaustive permutation oracle, importing neither planner nor controls, checks the exact history, all transitions, feasibility, minimum cost, lexical tie break, and search count. All eleven fixtures must be recorded and checked; this is a fixed authored functional evaluation, not a general repair benchmark.
+
+First execution uses a fresh runs/01 directory, at most 15 seconds and 64 MiB of plans. Exceptions preserve partial plans and a failure receipt. Do not overwrite or rerun this first execution. Any amendment requires separate source, registration, output, and explicit disclosure. The primary registration and all original baseline seals remain bound and unchanged. Runtime is an aggregate local execution receipt, not a production latency claim.

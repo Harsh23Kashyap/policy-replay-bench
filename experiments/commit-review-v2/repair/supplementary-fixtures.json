@@ -1,0 +1,95 @@
+{
+  "schema": "commit-review-repair-fixtures-v2",
+  "status": "Prospectively authored before first planner evaluation; adds nonzero-cost and history-preservation cases to six primary-frozen fixtures",
+  "fixtures": [
+    {
+      "id": "move_commit_before_expiry",
+      "condition": "disjoint_targets--write_unrelated--expiry-2--alt-0",
+      "order": [
+        "prepare-0",
+        "tick",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "mutate"
+      ],
+      "prefix_length": 1,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": true,
+      "expected_cost": 1,
+      "authored_reason": "One adjacent swap puts the pending commit before the future tick without changing the fixed preparation."
+    },
+    {
+      "id": "preserve_target_before_competing_write",
+      "condition": "shared_target--write_unrelated--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "prepare-1",
+        "commit-1",
+        "commit-0",
+        "mutate",
+        "tick"
+      ],
+      "prefix_length": 2,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": true,
+      "expected_cost": 1,
+      "authored_reason": "One adjacent swap commits target request0 before the competing shared-target request advances its version."
+    },
+    {
+      "id": "move_commit_before_resource_change",
+      "condition": "disjoint_targets--advance_target--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "mutate",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 1,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": true,
+      "expected_cost": 1,
+      "authored_reason": "One adjacent swap places the pending commit before the future resource change."
+    },
+    {
+      "id": "preserve_a_global_refusal",
+      "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "mutate",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 3,
+      "target_request": 1,
+      "history_arm": "global_revision",
+      "expected_possible": true,
+      "expected_cost": 0,
+      "authored_reason": "The broader policy already withheld request0; keep that past refusal and complete the independent pending request1."
+    },
+    {
+      "id": "already_finished_is_not_pending",
+      "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "mutate",
+        "tick"
+      ],
+      "prefix_length": 2,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": false,
+      "authored_reason": "The target commit is already in the fixed prefix; a repair cannot create another copy."
+    }
+  ]
+}

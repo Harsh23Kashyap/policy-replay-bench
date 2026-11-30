@@ -21,3 +21,5 @@ handle.addEventListener('pointerdown',event=>{origin={x:event.clientX,y:event.cl
 function position(x,y){tools.style.left=Math.max(8,Math.min(innerWidth-tools.offsetWidth-8,x))+'px';tools.style.top=Math.max(8,Math.min(innerHeight-tools.offsetHeight-8,y))+'px';tools.style.bottom='auto';tools.style.right='auto';}
 handle.addEventListener('pointermove',event=>{if(origin)position(origin.left+event.clientX-origin.x,origin.top+event.clientY-origin.y);});handle.addEventListener('pointerup',()=>origin=null);
 handle.addEventListener('keydown',event=>{const delta={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[event.key];if(delta){event.preventDefault();position(tools.offsetLeft+delta[0],tools.offsetTop+delta[1]);}});
+
+$('tool-toggle').addEventListener('click',()=>{const closed=$('ui-toolbar').classList.toggle('tools-collapsed');$('tool-toggle').setAttribute('aria-expanded',String(!closed));$('tool-toggle').setAttribute('aria-label',closed?'Show page tools':'Hide page tools');$('tool-toggle').textContent=closed?'Tools':'Close tools';});

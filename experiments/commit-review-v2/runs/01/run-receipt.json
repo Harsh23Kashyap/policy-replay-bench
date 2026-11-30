@@ -1,0 +1,22 @@
+{
+  "schema": "commit-review-run-v2",
+  "complete": true,
+  "registered_sha256": "f965057833a6813fc1229dbda29685c90ae4748a81a7eaa79449fe2b830af60b",
+  "cohort_sha256": "794100fe900edc7c1999b92385d0d9023f8b22fcd9c2b303ab36d9de4b4f3693",
+  "original_files_unchanged": 42,
+  "started_utc": "2026-11-30T13:45:49.088520+00:00",
+  "limits": {
+    "seconds": 120,
+    "bytes": 268435456
+  },
+  "environment": {
+    "python": "3.14.7",
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O"
+  },
+  "scope": "Deterministic local simulation; no model, network, shell action or real effect",
+  "finished_utc": "2026-11-30T13:45:52.095439+00:00",
+  "elapsed_seconds": 3.007038208001177,
+  "schedules_recorded": 12960,
+  "output_bytes": 170352824,
+  "records_sha256": "6fa18434e9897a4670c3d0bf6ec05aa991be1096e88ad4a29e83049b457d9ea1"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "commit-review-repair-fixtures-v2",
+  "status": "Authored before planner evaluation; not measured results",
+  "fixtures": [
+    {
+      "id": "revoked_without_replacement",
+      "condition": "disjoint_targets--revoke_primary--expiry-3--alt-0",
+      "order": [
+        "mutate",
+        "prepare-0",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 1,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": false,
+      "authored_reason": "The fixed prefix revoked the only target approval; no remaining event issues authority."
+    },
+    {
+      "id": "surviving_alternative",
+      "condition": "shared_target--revoke_primary--expiry-3--alt-1",
+      "order": [
+        "mutate",
+        "prepare-0",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 1,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": true,
+      "authored_reason": "The second complete target approval remains live; commit target before another write changes its version."
+    },
+    {
+      "id": "unrelated_write",
+      "condition": "disjoint_targets--write_unrelated--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "mutate",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 2,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": true,
+      "authored_reason": "The unrelated target write does not invalidate the target approval."
+    },
+    {
+      "id": "expiry_equality",
+      "condition": "disjoint_targets--write_unrelated--expiry-2--alt-0",
+      "order": [
+        "prepare-0",
+        "tick",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "mutate"
+      ],
+      "prefix_length": 2,
+      "target_request": 0,
+      "history_arm": "direct_atomic",
+      "expected_possible": false,
+      "authored_reason": "Clock equals expiry in the fixed prefix and cannot move backwards."
+    },
+    {
+      "id": "shared_approval_consumed",
+      "condition": "shared_approval--write_unrelated--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "mutate",
+        "tick"
+      ],
+      "prefix_length": 2,
+      "target_request": 1,
+      "history_arm": "direct_atomic",
+      "expected_possible": false,
+      "authored_reason": "The first committed request consumed shared authority and advanced the shared target."
+    },
+    {
+      "id": "unauthorized_past_is_not_repaired",
+      "condition": "disjoint_targets--revoke_primary--expiry-3--alt-0",
+      "order": [
+        "prepare-0",
+        "mutate",
+        "commit-0",
+        "prepare-1",
+        "commit-1",
+        "tick"
+      ],
+      "prefix_length": 3,
+      "target_request": 1,
+      "history_arm": "preflight_only",
+      "expected_possible": false,
+      "authored_reason": "A cached-preflight history has already applied an unauthorized effect; suffix reordering cannot repair that past."
+    }
+  ]
+}

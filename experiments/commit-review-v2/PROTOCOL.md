@@ -1,6 +1,6 @@
 # Commit Review v2 — bounded integration protocol
 
-30 November 2026. DRAFT, UNRUN, NOT FROZEN. No evaluator, cohort, labels or measured results exist yet. Freeze the final protocol, generator, independent reference, controls and validator together in a committed registration before scoring. Preserve every first failure.
+30 November 2026. Registered before primary cohort scoring. The fixed cohort, controls, independent reference and validator have been constructed and checked on authored boundary fixtures; the full 12,960-schedule evaluation remains unrun at registration. The six repair fixtures are authored expectations, not measured planner outcomes. The repair implementation must be separately hash-bound before planner evaluation. Preserve every first failure.
 
 ## Question and contribution boundary
 

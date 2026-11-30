@@ -43,6 +43,6 @@ Approvals are authentic by construction. There is no cryptographic issuer, distr
 
 ## Application work and unrun next steps
 
-The schedule inspection and bounded repair application is not complete. Six repair boundary fixtures were authored before scoring; the planner remains unrun and must be separately bound before evaluation. A repair can reorder existing future events only, preserve the inspected prefix and policy, and cannot repair a past unauthorized effect by changing history. No usability or time-saving result is established.
+The schedule inspection application is implemented in a private preview, with native QA and publication still incomplete. The separately registered repair evaluation now records all 11 fixed authored fixtures and an independent exhaustive check. See repair/FINDINGS.md; the six primary-frozen examples remain unchanged, and five supplementary examples were added before planner execution. This supersedes the earlier unrun planner status. A repair can reorder existing future events only, preserve the inspected prefix and policy, and cannot repair a past unauthorized effect by changing history. No usability or time-saving result is established.
 
 Next experiment — unrun: refine the model against an actual transactional service and independently collected schedules, including an explicit clock and recovery contract. Native application QA, publication, artifact equality and first hosted performance measurements remain separate delivery gates. No outreach was sent.

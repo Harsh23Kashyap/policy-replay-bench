@@ -1,0 +1,2 @@
+# Preserve the original timing receipt's sealed CRLF bytes on every checkout.
+results/timing.csv text eol=crlf

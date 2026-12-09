@@ -37,6 +37,6 @@ The [official Agent-C repository](https://github.com/structuredllm/agent-c) cont
 
 The GitHub Pages workflow builds an explicit allowlist in `website/dist`. Repository publication and hosted validation are separate delivery steps; a local build alone is not proof of deployment. This package includes no outreach email, application tracker or resume.
 
-Work in this repository was prepared with Codex assistance. Authored scenario labels and policy assumptions are visible for review.
+Authored scenario labels and policy assumptions are visible for review.
 
 Authored code and traces are MIT licensed. Bundled fonts retain the OFL terms included beside their files. The Agent-C paper and upstream project retain their respective rights.

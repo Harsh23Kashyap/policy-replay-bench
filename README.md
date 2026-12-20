@@ -12,6 +12,9 @@ On this diagnostic suite, event order catches 23/60 violations and the bound mon
 
 Python 3.11+ and Node.js for the optional JavaScript syntax check. No Python packages, paid API or GPU are required.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3 -m unittest discover -s tests -v
 python3 validate.py
